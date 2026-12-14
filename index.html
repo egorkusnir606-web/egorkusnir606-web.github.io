@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Playigru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Playigru</a>
+      <nav class="nav-links" id="navMenu">
+        <a href="#news">Новости</a>
+        <a href="#games">Скачать игры</a>
+        <a href="#rules">Правила</a>
+      </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный экран -->
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <h1 class="anim-hero" style="--d: 0.06s">Приветствуем на сайте Playigru</h1>
+        <p class="hero-sub anim-hero" style="--d: 0.16s">Playigru City 1.9 уже доступна для Windows.</p>
+        <div class="hero-actions anim-hero" style="--d: 0.24s">
+          <a href="#playigru-city" class="btn btn-primary">Скачать Playigru City</a>
+          <a href="#games" class="btn btn-secondary">Скачать игры</a>
+          <a href="#rules" class="btn btn-secondary">Правила</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Новости в стиле Google News с реальными фото -->
+    <section id="news" class="section">
+      <div class="section-head reveal">
+        <h2>Новости</h2>
+      </div>
+
+      <div class="gnews-feed">
+        <!-- 1. GTA 6 -->
+        <article class="gnews-card gnews-featured reveal"
+          data-title="GTA 6 сейчас портируют на ПК"
+          data-meta="Rockstar / ПК • 10 дек. 2026"
+          data-img="gta6.jpg"
+          data-full="Работа над компьютерной версией Grand Theft Auto VI уже идёт. Ожидается поддержка высоких разрешений, разблокированный FPS и расширенные графические настройки под современные видеокарты.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot"></span>
+              <span>Главное</span>
+              <span class="dot-sep">•</span>
+              <time>10 дек.</time>
+            </div>
+            <h3>GTA 6 сейчас портируют на ПК</h3>
+            <p>ПК-версия в активной разработке: обещают высокую частоту кадров и улучшенную графику.</p>
+          </div>
+          <div class="gnews-thumb">
+            <img src="gta6.jpg" alt="GTA 6" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 2. Steam 17 декабря (Гейб Ньюэлл) -->
+        <article class="gnews-card reveal"
+          data-title="17 декабря в Steam будут крутые скидки"
+          data-meta="Steam / Гейб Ньюэлл • 10 дек. 2026"
+          data-img="gaben.jpg"
+          data-full="17 декабря в магазине Valve стартует крупная зимняя распродажа. Игроков ждут большие скидки на главные хиты года, AAA-релизы и инди-проекты.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-blue"></span>
+              <span>Steam</span>
+              <span class="dot-sep">•</span>
+              <time>17 декабря</time>
+            </div>
+            <h3>17 декабря в Steam будут крутые скидки</h3>
+            <p>Большая распродажа стартует уже скоро — крупные скидки на популярные игры и хиты.</p>
+          </div>
+          <div class="gnews-thumb">
+            <img src="gaben.jpg" alt="Гейб Ньюэлл — Steam" class="img-face" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 3. Выход игры Unlimited -->
+        <article class="gnews-card reveal"
+          data-title="Выйдет новая игра Unlimited"
+          data-meta="Анонс / ПК • 10 дек. 2026"
+          data-img="unlimited.jpg"
+          data-full="Футуристическая гоночная игра Unlimited готовится к выходу на ПК. Игроков ждут антигравитационные болиды, реалистичная физика инерции и полная свобода маршрута с возможностью вылетать за пределы трассы.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-amber"></span>
+              <span>Анонс</span>
+              <span class="dot-sep">•</span>
+              <time>10 дек.</time>
+            </div>
+            <h3>Скоро выйдет новая игра Unlimited</h3>
+            <p>Антигравитационные гонки на ПК с физикой инерции и свободой срезки трасс.</p>
+          </div>
+          <div class="gnews-thumb">
+            <img src="unlimited.jpg" alt="Unlimited" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 3. Steam постквантовая защита и статистика железа -->
+        <article class="gnews-card reveal"
+          data-title="Steam обновил защиту до постквантовой, а RTX 5070 стала лидером"
+          data-meta="Valve / Steam • 10 дек. 2026"
+          data-img="steam.svg"
+          data-full="В бета-версии клиента Steam появилось шифрование ML-KEM для защиты соединений от будущих квантовых угроз. По свежему опросу железа Steam видеокарта RTX 5070 вышла на первое место по популярности.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-blue"></span>
+              <span>Valve</span>
+              <span class="dot-sep">•</span>
+              <time>10 дек.</time>
+            </div>
+            <h3>Steam перешёл на постквантовое шифрование в бете</h3>
+            <p>Клиент получил защиту ML-KEM, а RTX 5070 возглавила статистику видеокарт площадки.</p>
+          </div>
+          <div class="gnews-thumb thumb-contain">
+            <img src="steam.svg" alt="Steam" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 4. Counter-Strike 2 -->
+        <article class="gnews-card reveal"
+          data-title="В Counter-Strike 2 вернули карту Cobblestone и добавили режим 3v3"
+          data-meta="CS2 • 9 дек. 2026"
+          data-img="cs2.jpg"
+          data-full="Valve выпустила обновление для CS2: классическая карта Cobblestone снова доступна в официальном подборе игр, а также появился быстрый режим Rush 3 на 3.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-amber"></span>
+              <span>Counter-Strike 2</span>
+              <span class="dot-sep">•</span>
+              <time>9 дек.</time>
+            </div>
+            <h3>В CS2 вернули легендарную карту Cobblestone</h3>
+            <p>Вместе с картой в игру добавили быстрый режим Rush формата 3 на 3.</p>
+          </div>
+          <div class="gnews-thumb">
+            <img src="cs2.jpg" alt="Counter-Strike 2" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 5. The Witcher 4 -->
+        <article class="gnews-card reveal"
+          data-title="The Witcher 4 нацелен на 2028 год — весь сюжет пишут люди"
+          data-meta="CD Projekt Red • 9 дек. 2026"
+          data-img="witcher.jpg"
+          data-full="CDPR подтвердила релизное окно «Ведьмака 4» с Цири в главной роли на 2028 год и подчеркнула, что весь креатив, диалоги и квесты создаются исключительно вручную без генеративного ИИ.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-gray"></span>
+              <span>The Witcher 4</span>
+              <span class="dot-sep">•</span>
+              <time>9 дек.</time>
+            </div>
+            <h3>«Ведьмак 4» планируют выпустить в 2028 году</h3>
+            <p>Студия сравнила масштаб проекта со скачком между GTA V и GTA VI.</p>
+          </div>
+          <div class="gnews-thumb">
+            <img src="witcher.jpg" alt="The Witcher" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 6. Cyberpunk 2 -->
+        <article class="gnews-card reveal"
+          data-title="Над Cyberpunk 2 работают уже почти 200 разработчиков"
+          data-meta="Project Orion • 8 дек. 2026"
+          data-img="cyberpunk.jpg"
+          data-full="Команда сиквела Cyberpunk расширяется и к концу 2027 года вырастет до 320 человек. Новых DLC для Cyberpunk 2077 больше не будет — все силы брошены на продолжение.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-amber"></span>
+              <span>Cyberpunk 2</span>
+              <span class="dot-sep">•</span>
+              <time>8 дек.</time>
+            </div>
+            <h3>Над Cyberpunk 2 работают уже около 200 человек</h3>
+            <p>К концу 2027 года студия планирует расширить штат сиквела до 320 сотрудников.</p>
+          </div>
+          <div class="gnews-thumb">
+            <img src="cyberpunk.jpg" alt="Cyberpunk" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 7. Portal 2 -->
+        <article class="gnews-card reveal"
+          data-title="Valve отключила онлайн-поиск напарника в Portal 2"
+          data-meta="Valve / Безопасность • 8 дек. 2026"
+          data-img="portal2.jpg"
+          data-full="Из-за выявленной RCE-уязвимости в старых играх на движке Source компания Valve выпустила патч безопасности и временно отключила автоматический подбор игроков в кооперативе Portal 2.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-blue"></span>
+              <span>Portal 2</span>
+              <span class="dot-sep">•</span>
+              <time>8 дек.</time>
+            </div>
+            <h3>Valve закрыла кооперативный матчмейкинг Portal 2</h3>
+            <p>Решение связано с устранением критической уязвимости движка Source.</p>
+          </div>
+          <div class="gnews-thumb">
+            <img src="portal2.jpg" alt="Portal 2" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 8. Resident Evil -->
+        <article class="gnews-card reveal"
+          data-title="Resident Evil Requiem получит DLC, а фильм собрал $424 млн"
+          data-meta="Capcom • 7 дек. 2026"
+          data-img="re4.jpg"
+          data-full="Дополнение для Resident Evil Requiem активно разрабатывается, а киноадаптация серии стала одним из самых кассовых игровых фильмов года, преодолев отметку в $424 млн сборов.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-gray"></span>
+              <span>Resident Evil</span>
+              <span class="dot-sep">•</span>
+              <time>7 дек.</time>
+            </div>
+            <h3>Дополнение для Resident Evil Requiem выйдет по плану</h3>
+            <p>Capcom развивает игру дальше на фоне кассового успеха нового фильма по франшизе.</p>
+          </div>
+          <div class="gnews-thumb">
+            <img src="re4.jpg" alt="Resident Evil" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 9. Fortnite -->
+        <article class="gnews-card reveal"
+          data-title="Fortnite Infinite: обновление баланса и скорый Winterfest"
+          data-meta="Epic Games • 6 дек. 2026"
+          data-img="fortnite.png"
+          data-full="В свежем патче Fortnite усилили оружие Marvel и добавили коллаборацию с Post Malone. По утечкам, праздничный Winterfest 2026 с бесплатными подарками стартует уже в середине декабря.">
+          <div class="gnews-content">
+            <div class="gnews-source">
+              <span class="source-dot dot-blue"></span>
+              <span>Fortnite</span>
+              <span class="dot-sep">•</span>
+              <time>6 дек.</time>
+            </div>
+            <h3>Fortnite готовится к зимнему ивенту Winterfest</h3>
+            <p>Игроков ждут бесплатные ежедневные награды, коллаборация с Post Malone и ребаланс.</p>
+          </div>
+          <div class="gnews-thumb thumb-contain">
+            <img src="fortnite.png" alt="Fortnite" loading="lazy" />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Скачать игры -->
+    <section id="games" class="section">
+      <div class="section-head reveal">
+        <h2>Скачать игры</h2>
+      </div>
+
+      <div class="games-stack">
+        <article class="game-showcase glass-card" id="playigru-city" style="flex-wrap:wrap">
+          <div class="game-cover" style="width:min(100%,360px);height:auto;aspect-ratio:16/9">
+            <img src="playigru-city-19.png?v=cover1" alt="Playigru City — вишнёвый ВАЗ-2106 на фоне Северного моста на закате" loading="lazy" style="width:100%;height:100%;object-fit:cover" />
+          </div>
+          <div class="game-info" style="flex:1 1 285px;min-width:0">
+            <div class="game-meta" style="flex-wrap:wrap">
+              <span class="game-badge">BAKSIS • Версия 1.9</span>
+              <span class="game-badge">Windows x64 • 56,2 МБ</span>
+            </div>
+            <h3>Playigru City</h3>
+            <p>Ты живёшь в Яровске. Утром спускаешься на лифте во двор, а у подъезда уже ждёт твоя вишнёвая «шестёрка». Заводи мотор и выбирай маршрут. Можно прокатиться по городу мимо парка «Липы» или выехать на Северный мост и проверить, сколько выжмешь из ВАЗ-2106 на трёх километрах прямой. Успеешь доехать до Северина до заката?</p>
+            <div class="game-buttons">
+              <a href="https://github.com/egorkusnir606-web/egorkusnir606-web.github.io/releases/download/v1.9/Playigru-City-Setup-1.9.exe" download="Playigru-City-Setup-1.9.exe" class="btn btn-primary">Скачать установщик</a>
+            </div>
+            <details style="margin-top:14px;overflow-wrap:anywhere;font-size:14px">
+              <summary style="cursor:pointer">Установка и проверка файла</summary>
+              <p>Установщик создаст ярлык Playigru City на рабочем столе. Файл без цифровой подписи. Windows может показать предупреждение.</p>
+              <code>SHA-256 • 81D86CE25B0899E4050AF8D7E5A3A04517600AFBCE1540C1A3A001E2F95F8CA5</code>
+            </details>
+          </div>
+        </article>
+        <div class="game-showcase glass-card reveal">
+          <div class="game-cover">
+            <img src="mario.png" alt="Super Mario" loading="lazy" />
+          </div>
+          <div class="game-info">
+            <div class="game-meta">
+              <span class="game-badge">Аркада • 2.8 МБ</span>
+              <span class="game-badge">Windows (.exe) • Установщик</span>
+            </div>
+            <h3>Super Mario Bros.</h3>
+            <p>Отдельная игра для Windows (без браузера): 4 уровня, главное меню, пауза, музыка и все звуковые эффекты. Запусти установщик — и играй с ярлыка на Рабочем столе.</p>
+            <div class="game-buttons">
+              <a href="https://github.com/egorkusnir606-web/egorkusnir606-web.github.io/releases/download/v1.9/SuperMario_Setup.exe" download="SuperMario_Setup.exe" class="btn btn-primary">Скачать установщик</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Правила -->
+    <section id="rules" class="section">
+      <div class="section-head reveal">
+        <h2>Правила</h2>
+      </div>
+
+      <div class="rules-list">
+        <div class="rule-item glass-card reveal">
+          <span class="rule-num">01</span>
+          <p>Без оскорблений, спама, флуда и рекламы.</p>
+        </div>
+        <div class="rule-item glass-card reveal">
+          <span class="rule-num">02</span>
+          <p>Запрещено выкладывать вирусы и выдавать себя за администрацию.</p>
+        </div>
+        <div class="rule-item glass-card reveal">
+          <span class="rule-num">03</span>
+          <p>Администрация не отвечает за сторонние ссылки — проверяйте файлы перед запуском.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <div class="footer-inner">
+      <span>Playigru</span>
+      <span>© 2026</span>
+    </div>
+  </footer>
+
+  <!-- Модальное окно новости с фото -->
+  <div class="modal" id="newsModal" aria-hidden="true">
+    <div class="modal-card glass-card">
+      <div class="modal-top">
+        <span id="modalMeta"></span>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalBody"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
