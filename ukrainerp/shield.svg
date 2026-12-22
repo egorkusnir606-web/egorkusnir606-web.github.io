@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 54" role="img" aria-label="Ukraine RP">
+  <defs>
+    <linearGradient id="sea" x2=".35" y2="1"><stop stop-color="#4fceff"/><stop offset="1" stop-color="#1671ff"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffed79"/><stop offset="1" stop-color="#ffbd14"/></linearGradient>
+  </defs>
+  <path fill="#07172e" d="M2 6 24 1 46 6v20q0 14-22 27Q2 40 2 26Z"/>
+  <path fill="url(#sea)" d="M5 8 24 4l19 4v17q0 13-19 24Q5 38 5 25Z"/>
+  <path fill="#06235b" d="m9 11 15-3 15 3v15q0 9-15 19Q9 35 9 26Z"/>
+  <path fill="url(#sun)" d="M24 10l3 7-1 11 4-4v-6l6-5v13l-10 9v4l-2 2-2-2v-4l-10-9V13l6 5v6l4 4-1-11Z"/>
+</svg>
